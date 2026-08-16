@@ -1,0 +1,6 @@
+CourseNumber,CourseName,Prerequisites
+CS101,Introduction to Programming
+CS102,Data Structures,CS101
+CS300,Data Structures and Algorithms II,CS101,CS102
+MATH201,Discrete Mathematics
+CS250,Software Development Lifecycle,CS101
